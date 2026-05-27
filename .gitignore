@@ -1,0 +1,10 @@
+token.txt
+.env
+.env.*
+!.env.example
+
+/node_modules
+/.DS_Store
+/.playwright-mcp
+/.serena
+/dist

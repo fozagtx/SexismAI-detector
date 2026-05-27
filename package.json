@@ -1,0 +1,30 @@
+{
+  "name": "sexismai",
+  "version": "0.0.0",
+  "private": true,
+  "description": "SexismAi Reddit moderation tool built with Devvit.",
+  "type": "module",
+  "scripts": {
+    "prepare": "husky",
+    "format": "prettier --ignore-unknown --write .",
+    "check": "npm run typecheck",
+    "build": "tsc --noEmit",
+    "build:watch": "tsc --noEmit --watch --preserveWatchOutput",
+    "typecheck": "tsc --noEmit",
+    "settings:gemini-key": "npx devvit settings set geminiApiKey",
+    "upload": "npm run build && npx devvit upload",
+    "playtest": "npm run build && npx devvit playtest"
+  },
+  "dependencies": {
+    "@devvit/public-api": "^0.13.0"
+  },
+  "devDependencies": {
+    "@devvit/cli": "0.13.0",
+    "@types/node": "^20.17.19",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.0.5",
+    "prettier": "^3.8.3",
+    "typescript": "^6.0.3"
+  },
+  "license": "BSD-3-Clause"
+}
